@@ -1,0 +1,24 @@
+BEAT THE HEAT - PWA PAKKET
+
+INHOUD
+- index.html: de originele meertalige game met ingesloten afbeeldingen, alleen PWA-links/registratie toegevoegd
+- manifest.webmanifest: appnaam, iconen, installatieweergave
+- service-worker.js: offline cache van de game en iconen
+- icons/: appiconen op basis van het bestaande Beat the Heat-logo
+
+PUBLICEREN
+1. Pak deze ZIP uit.
+2. Publiceer alle bestanden en mappen samen in dezelfde map op een HTTPS-webserver.
+3. Open de HTTPS-link eenmaal online op elk apparaat. Wacht totdat de offline-cache is gevuld.
+4. Installeer op Windows via Edge > Apps > Deze site installeren als app.
+5. Installeer op Android via Chrome > App installeren / Toevoegen aan startscherm.
+6. Test offline na de eerste online installatie en laadbeurt.
+
+BELANGRIJK
+- Direct openen als file:/// is GEEN installeerbare PWA.
+- SharePoint-bestandsvoorbeeld is niet automatisch geschikte PWA-hosting.
+- Volledig scherm zonder systeembalken kan niet op elk apparaat worden gegarandeerd.
+- De originele game gebruikt een externe Google Fonts-stylesheet. Offline gebruikt de game een bestaande systeemfont-fallback.
+- Scorebord synchroniseert niet automatisch tussen apparaten; hiervoor is aparte backend nodig.
+- Bij updates: pas CACHE_VERSION in service-worker.js aan om oude caches te verwijderen.
+- Controleer of het bedrijfsbeleid het hosten van de game en PWA-installatie toestaat.

@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Beat the Heat - Diagnostic Challenge",
+  "short_name": "Beat the Heat",
+  "description": "Automotive Diagnostic Challenge",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#FFFFFF",
+  "theme_color": "#003A70",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
